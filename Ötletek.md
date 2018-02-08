@@ -12,5 +12,5 @@
 
 * a fogalomhálóban mint irányítatlan gráfban legrövidebb utat nézni
 * a 100 leggyakoribb szóból készített fogalomhálót nézegetni
-* az először használ Formal Concept Anal eszköz kimenetét megérteni (mert gyorsabb, mint Péteréké)
+* [az először használ Formal Concept Anal eszköz](http://ceur-ws.org/Vol-1637/paper_1.pdf) kimenetét megérteni (mert gyorsabb, mint Péteréké)
 * a fogalmakat megnevezni klaszterközépponttal
