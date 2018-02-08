@@ -1,6 +1,6 @@
 * nézzük meg mindenképp ha odaérünk (és a szervezők kiadják a tesztre vonatkozó gold hipernímákat), hogy a teszt hipernímái mennyire fedtek át a teszt illetve dev gold hipernímáival, mert ugye mi azzal (adott esetben) nagyon lekorlátozhattuk megunkat, hogy csak azok közül válogattunk, ha ez az átfedés alacsony volt
 
-# Ennek a shared tasknak keretein kívül
+# Ennek a shared tasknak a keretein kívül
 
 ## ritkaembedding
 
